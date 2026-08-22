@@ -1,3 +1,4 @@
+<img width="1280" height="720" alt="Forward Kinematics" src="https://github.com/user-attachments/assets/cfbced30-b37f-4511-bbe6-bed871835a9b" />
 # Robot Kinematics — ABB IRB1200 (Forward Geometry)
 
 Implementation of forward and inverse kinematics for the **ABB IRB1200** industrial robot arm, built using an object-oriented approach in **C#** and **Python**. This project covers the full kinematic pipeline — from coordinate frame assignment to real-time computation of joint angles and end-effector pose.
