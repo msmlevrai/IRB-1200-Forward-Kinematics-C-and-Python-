@@ -37,4 +37,4 @@ Timestamps:
 
 **Mamadou Sory Maiga**
 Mechatronics Engineering Student, Óbuda University
-[LinkedIn] | [YouTube]
+[[LinkedIn](https://www.linkedin.com/in/mamadou-sory-maiga-0612112ab/)] | [[YouTube](https://www.youtube.com/@msmhightech)]
