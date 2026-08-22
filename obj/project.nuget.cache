@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "DOK0QUnrelo=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Baco\\Documents\\PROJECTS\\FinalProjectIndustrialRobot\\FGandIGforIRB1200\\FGandIGforIRB1200.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Baco\\.nuget\\packages\\mathnet.numerics\\5.0.0\\mathnet.numerics.5.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

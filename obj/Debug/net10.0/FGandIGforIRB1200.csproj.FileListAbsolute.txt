@@ -1,0 +1,17 @@
+C:\Users\Baco\Documents\Projects\FinalProjectIndustrialRobot\FGandIGforIRB1200\bin\Debug\net10.0\FGandIGforIRB1200.exe
+C:\Users\Baco\Documents\Projects\FinalProjectIndustrialRobot\FGandIGforIRB1200\bin\Debug\net10.0\FGandIGforIRB1200.deps.json
+C:\Users\Baco\Documents\Projects\FinalProjectIndustrialRobot\FGandIGforIRB1200\bin\Debug\net10.0\FGandIGforIRB1200.runtimeconfig.json
+C:\Users\Baco\Documents\Projects\FinalProjectIndustrialRobot\FGandIGforIRB1200\bin\Debug\net10.0\FGandIGforIRB1200.dll
+C:\Users\Baco\Documents\Projects\FinalProjectIndustrialRobot\FGandIGforIRB1200\bin\Debug\net10.0\FGandIGforIRB1200.pdb
+C:\Users\Baco\Documents\Projects\FinalProjectIndustrialRobot\FGandIGforIRB1200\obj\Debug\net10.0\FGandIGforIRB1200.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Baco\Documents\Projects\FinalProjectIndustrialRobot\FGandIGforIRB1200\obj\Debug\net10.0\FGandIGforIRB1200.AssemblyInfoInputs.cache
+C:\Users\Baco\Documents\Projects\FinalProjectIndustrialRobot\FGandIGforIRB1200\obj\Debug\net10.0\FGandIGforIRB1200.AssemblyInfo.cs
+C:\Users\Baco\Documents\Projects\FinalProjectIndustrialRobot\FGandIGforIRB1200\obj\Debug\net10.0\FGandIGforIRB1200.csproj.CoreCompileInputs.cache
+C:\Users\Baco\Documents\Projects\FinalProjectIndustrialRobot\FGandIGforIRB1200\obj\Debug\net10.0\FGandIGforIRB1200.dll
+C:\Users\Baco\Documents\Projects\FinalProjectIndustrialRobot\FGandIGforIRB1200\obj\Debug\net10.0\refint\FGandIGforIRB1200.dll
+C:\Users\Baco\Documents\Projects\FinalProjectIndustrialRobot\FGandIGforIRB1200\obj\Debug\net10.0\FGandIGforIRB1200.pdb
+C:\Users\Baco\Documents\Projects\FinalProjectIndustrialRobot\FGandIGforIRB1200\obj\Debug\net10.0\FGandIGforIRB1200.genruntimeconfig.cache
+C:\Users\Baco\Documents\Projects\FinalProjectIndustrialRobot\FGandIGforIRB1200\obj\Debug\net10.0\ref\FGandIGforIRB1200.dll
+C:\Users\Baco\Documents\Projects\FinalProjectIndustrialRobot\FGandIGforIRB1200\bin\Debug\net10.0\MathNet.Numerics.dll
+C:\Users\Baco\Documents\Projects\FinalProjectIndustrialRobot\FGandIGforIRB1200\obj\Debug\net10.0\FGandIGforIRB1200.csproj.AssemblyReference.cache
+C:\Users\Baco\Documents\Projects\FinalProjectIndustrialRobot\FGandIGforIRB1200\obj\Debug\net10.0\FGandIGf.E5A1D770.Up2Date
