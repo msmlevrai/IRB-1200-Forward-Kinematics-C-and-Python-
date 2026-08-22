@@ -32,3 +32,9 @@ Timestamps:
 - **Languages:** C#, Python
 - **Concepts:** Linear algebra, DH convention, homogeneous transformations
 - **Paradigm:** Object-Oriented Programming (OOP)
+
+# 👤 Author
+
+**Mamadou Sory Maiga**
+Mechatronics Engineering Student, Óbuda University
+[LinkedIn] | [YouTube]
