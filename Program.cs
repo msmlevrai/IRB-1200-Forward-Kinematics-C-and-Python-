@@ -257,8 +257,8 @@ namespace Kinematics
             double alpha_2=Atan2(Z,Math.Sqrt(Pow(X,2)+Pow(Y,2))) ;
             double J2_3 = -90+alpha_2-beta_2; 
             for(int i=4;i<6;i++)Joints_Configs[i,1]=J2_3;
-            beta_2=Atan2(-Math.Sqrt(Pow(25,2)+Pow(345,2))*S(J3_4+phi_1),345+Math.Sqrt(Pow(25,2)+Pow(345,2))*C(J3_4+phi_1));
-            double J2_4 = -90+alpha_2+beta_2; 
+            beta_2=Atan2(Math.Sqrt(Pow(25,2)+Pow(345,2))*S(J3_4+phi_1),345+Math.Sqrt(Pow(25,2)+Pow(345,2))*C(J3_4+phi_1));
+            double J2_4 = -90+alpha_2-beta_2; 
             for(int i=6;i<8;i++)Joints_Configs[i,1]=J2_4;
             
 
